@@ -1,0 +1,79 @@
+# Visual Studio and .NET
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.dbmdl
+
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+out/
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+project.assets.json
+
+# ASP.NET / appsettings
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.Local
+
+# Entity Framework / database files
+*.db
+*.bak
+
+# Logs and test results
+*.log
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+*.opencover*
+
+# Publish
+publish/
+*.Publish.xml
+
+# ReSharper
+_ReSharper*/
+
+# User-specific files
+*.userprefs
+*.suo
+
+# Binaries
+*.dll
+*.exe
+*.pdb
+
+# Certificates
+*.pfx
+
+# Secrets
+secrets.json
+secrets.*.json
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code workspace
+*.code-workspace
+
+# Others
+*.vsix
+*.zip
+*.7z
