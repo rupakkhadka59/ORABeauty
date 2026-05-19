@@ -6,6 +6,7 @@ using ORABeauty.Infrastructure.Data;
 using ORABeauty.Infrastructure.Repositories;
 using ORABeauty.Services;
 using ORABeauty.Core.Interfaces;
+using ORABeauty.Core.Entities;
 using ORABeauty.API.Middleware;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -16,8 +17,9 @@ builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseInMemoryDatabase("ORABeauty"));
 
 builder.Services.AddScoped<IAuthService, AuthService>();
-builder.Services.AddScoped<IProductService, ProductService>();
-builder.Services.AddScoped(typeof(IRepository<>), typeof(ProductRepository));
+builder.Services.AddScoped<IProductService, ProductService>(); 
+builder.Services.AddScoped<IRepository<Product>, ProductRepository>();
+builder.Services.AddScoped<IRepository<User>, UserRepository>();
 
 var app = builder.Build();
 
